@@ -9,7 +9,7 @@
             </div>
             <div style="margin-left: auto;">
                 <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;"><br><br><br>
-                    Home
+                    Ho
                 </a>
                 <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;">
                     Men
