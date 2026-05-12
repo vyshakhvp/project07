@@ -12,13 +12,13 @@
                     Ho
                 </a>
                 <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;">
-                    Men
+                    Me
                 </a>
                 <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;">
-                    Women
+                    Wome
                 </a>
                     <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;">
-                    Kids
+                    Kid
                 </a>
                 <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;">
                     Contact
