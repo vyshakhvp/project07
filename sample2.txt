@@ -1,0 +1,104 @@
+<html>
+    <head>
+        <body>
+          <div>
+    <div style="color: white; background-color: rgb(13, 13, 28); padding: 20px;">
+        <nav style="display: flex; align-items: center;">
+            <div style="font-size: 30px; font-weight: bold;">
+                Fashion Hub
+            </div>
+            <div style="margin-left: auto;">
+                <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;"><br><br><br>
+                    Home
+                </a>
+                <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;">
+                    Men
+                </a>
+                <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;">
+                    Women
+                </a>
+                    <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;">
+                    Kids
+                </a>
+                <a href="" style="color: white; padding-left: 30px; font-size: 18px; text-decoration: none;">
+                    Contact
+                </a>
+            </div>
+        </nav>
+    </div>
+    <div style="background-color: rgb(207, 192, 192); height: 280px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+        <p style="font-size: 50px; margin: 0;">
+            New Fashion Collection
+        </p>
+        <p style="font-size: 20px;">
+            Upgrade your style 
+        </p>
+    </div>
+</div>
+        <p style="font-size: 20px; margin-left: 20px; ">PRODUCTS</p><hr>
+        <div style="display: flex; gap: 80px; margin-top: 20px;">
+           <div style="border: 1px solid rgb(125, 14, 14); height: 480px; width: 230px; text-align: center; border-radius: 20px; margin-left: 100px;">
+
+    <img src="https://m.media-amazon.com/images/I/81FKfp-j0PL._SY879_.jpg" 
+    alt="" style="width: 230px; height: 280px;">
+
+    <p style="font-size: 25px; font-weight: bold;">T-shirt</p>
+
+    <p style="font-weight: bold; font-size: 25px;">₹599</p>
+
+    <button style="padding: 10px 20px; background-color: rgb(185, 8, 8); color: white;">
+        Buy Now
+    </button>
+
+</div>
+         <div style="border: 1px solid rgb(171, 15, 15); height: 480px; width: 230px; text-align: center; border-radius: 20px; margin-left: 30px;">
+
+    <img src="https://m.media-amazon.com/images/I/71fJKbCU4xL._SY741_.jpg"
+    alt="" style="width: 230px; height: 280px;">
+
+    <p style="font-size: 25px; font-weight: bold;">Women Dress</p>
+
+    <p style="font-weight: bold; font-size: 25px;">₹2399</p>
+
+    <button style="padding: 10px 20px; background-color: rgb(185, 8, 8); color: white;">
+        Buy Now
+    </button>
+
+</div>
+         <div style="border: 1px solid rgb(125, 10, 10); height: 480px; width: 230px; text-align: center; border-radius: 20px; margin-left: 30px;">
+
+    <img src="https://m.media-amazon.com/images/I/71LnycrT7qL._SY879_.jpg"
+    alt="" style="width: 230px; height: 280px;">
+
+    <p style="font-size: 25px; font-weight: bold;">Shirt</p>
+
+    <p style="font-weight: bold; font-size: 25px;">₹1399</p>
+
+    <button style="padding: 10px 20px; background-color: rgb(185, 8, 8); color: white;">
+        Buy Now
+    </button>
+
+</div>
+         <div style="border: 1px solid rgb(143, 11, 11); height: 480px; width: 230px; text-align: center; border-radius: 20px; margin-left: 30px;">
+
+    <img src="https://m.media-amazon.com/images/I/61dFcpPdJkL._SY879_.jpg"
+    alt="" style="width: 230px; height: 280px;">
+
+    <p style="font-size: 25px; font-weight: bold;">Jeans</p>
+
+    <p style="font-weight: bold; font-size: 25px;">₹1299</p>
+
+    <button style="padding: 10px 20px; background-color: rgb(185, 8, 8); color: white;">
+        Buy Now
+    </button>
+</div>
+        </div>
+    <div style="color: white; background-color: rgb(17, 17, 36);  height: 60px;        display: flex;    justify-content: center;    align-items: center; font-size: 25px;">
+    <span style="margin-right: 15px;">©Fashion Hub</span> |
+    <span style="margin-left: 15px;">
+        Contact: fashionhub@gmail.com
+    </span>
+</div> 
+        </body>
+    </head>
+</html>
